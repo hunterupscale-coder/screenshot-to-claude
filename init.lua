@@ -1,5 +1,5 @@
 -- Screenshot-to-Claude automation
--- Hotkey: Ctrl+Option+S
+-- Hotkey: Ctrl+Option+Z
 --   1. Interactive area screen capture -> clipboard (no file saved)
 --   2. Verify the clipboard actually holds an image
 --   3. Focus the Claude app, wait 350ms, send Cmd+V to paste
@@ -51,6 +51,6 @@ local function shot2claude()
 end
 
 -- Bind the hotkey to the routine above.
-hs.hotkey.bind({ "ctrl", "alt" }, "s", shot2claude)
+hs.hotkey.bind({ "ctrl", "alt" }, "z", shot2claude)
 
-hs.alert.show("Screenshot-to-Claude loaded (Ctrl+Alt+S)")
+hs.alert.show("Screenshot-to-Claude loaded (Ctrl+Alt+Z)")

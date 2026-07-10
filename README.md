@@ -8,7 +8,7 @@ Press one hotkey, drag-select any region of your screen, and it lands straight i
 [Claude desktop app](https://claude.ai/download)'s message box — no file saved to disk, no
 manual paste. Powered by [Hammerspoon](https://www.hammerspoon.org/).
 
-**Hotkey:** `Ctrl` + `Option` + `S`
+**Hotkey:** `Ctrl` + `Option` + `Z`
 
 ![Screenshot-to-Claude demo](docs/demo.gif)
 
@@ -20,7 +20,7 @@ manual paste. Powered by [Hammerspoon](https://www.hammerspoon.org/).
 Drop a recording at `docs/demo.gif` and the image above will render automatically.
 
 1. Record the screen with QuickTime (**File → New Screen Recording**) or `Cmd+Shift+5`,
-   capturing a full `Ctrl+Option+S` → drag-select → paste-into-Claude cycle.
+   capturing a full `Ctrl+Option+Z` → drag-select → paste-into-Claude cycle.
 2. Convert the `.mov` to a GIF, e.g. with [Gifski](https://gif.ski/) or
    `ffmpeg -i demo.mov -vf "fps=15,scale=900:-1" docs/demo.gif`.
 3. `git add docs/demo.gif && git commit -m "Add demo GIF" && git push`.
@@ -65,7 +65,7 @@ macOS gates screen capture and synthetic keystrokes behind privacy settings. Ope
 
 ## Usage
 
-Put your cursor in Claude's message box → press `Ctrl+Option+S` → drag-select a region.
+Put your cursor in Claude's message box → press `Ctrl+Option+Z` → drag-select a region.
 You'll see a "Pasted screenshot into Claude" alert and the image in the input.
 
 ## Configuration
