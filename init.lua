@@ -8,14 +8,12 @@
 local CLAUDE_APP = "Claude"
 local PASTE_DELAY = 0.35 -- seconds to wait after focusing Claude before pasting
 
--- Enable the `hs` command-line tool so this can be tested/driven from a terminal.
-require("hs.ipc")
-
--- Simple logger so we can trace what happens on each trigger.
+-- Simple logger so we can trace what happens on each trigger (viewable in the
+-- Hammerspoon Console).
 local log = hs.logger.new("shot2claude", "info")
 
--- Core routine, exposed as a global so it can be invoked via: hs -c "shot2claude()"
-function shot2claude()
+-- Core routine, bound to the hotkey below.
+local function shot2claude()
   log.i("hotkey fired")
   -- Run interactive area select; -c copies to clipboard, no -o file so nothing is saved to disk.
   local task = hs.task.new(
