@@ -1,10 +1,31 @@
 # Screenshot → Claude
 
+![platform: macOS](https://img.shields.io/badge/platform-macOS-black)
+![powered by Hammerspoon](https://img.shields.io/badge/powered%20by-Hammerspoon-orange)
+![license: MIT](https://img.shields.io/badge/license-MIT-blue)
+
 Press one hotkey, drag-select any region of your screen, and it lands straight in the
 [Claude desktop app](https://claude.ai/download)'s message box — no file saved to disk, no
 manual paste. Powered by [Hammerspoon](https://www.hammerspoon.org/).
 
 **Hotkey:** `Ctrl` + `Option` + `S`
+
+![Screenshot-to-Claude demo](docs/demo.gif)
+
+<sub>*Placeholder — a real demo GIF drops in here (see below).*</sub>
+
+<details>
+<summary>Recording your own demo GIF</summary>
+
+Drop a recording at `docs/demo.gif` and the image above will render automatically.
+
+1. Record the screen with QuickTime (**File → New Screen Recording**) or `Cmd+Shift+5`,
+   capturing a full `Ctrl+Option+S` → drag-select → paste-into-Claude cycle.
+2. Convert the `.mov` to a GIF, e.g. with [Gifski](https://gif.ski/) or
+   `ffmpeg -i demo.mov -vf "fps=15,scale=900:-1" docs/demo.gif`.
+3. `git add docs/demo.gif && git commit -m "Add demo GIF" && git push`.
+
+</details>
 
 ## What it does
 
