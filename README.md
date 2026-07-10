@@ -12,21 +12,6 @@ manual paste. Powered by [Hammerspoon](https://www.hammerspoon.org/).
 
 ![Screenshot-to-Claude demo](docs/demo.gif)
 
-<sub>*Placeholder — a real demo GIF drops in here (see below).*</sub>
-
-<details>
-<summary>Recording your own demo GIF</summary>
-
-Drop a recording at `docs/demo.gif` and the image above will render automatically.
-
-1. Record the screen with QuickTime (**File → New Screen Recording**) or `Cmd+Shift+5`,
-   capturing a full `Ctrl+Option+Z` → drag-select → paste-into-Claude cycle.
-2. Convert the `.mov` to a GIF, e.g. with [Gifski](https://gif.ski/) or
-   `ffmpeg -i demo.mov -vf "fps=15,scale=900:-1" docs/demo.gif`.
-3. `git add docs/demo.gif && git commit -m "Add demo GIF" && git push`.
-
-</details>
-
 ## What it does
 
 1. Runs an interactive area screen capture (`screencapture -i -c`) straight to the clipboard — nothing is written to disk.
